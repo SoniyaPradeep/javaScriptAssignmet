@@ -4,7 +4,7 @@ btn.addEventListener("click", () => {
   let header = document.getElementById("greetheader");
   let headerText = header.innerText;
   let userName = document.getElementById("username").value;
-  header.innerText = headerText + " " + userName;
+  header.innerText = headerText + "," + " " + userName;
 });
 
 let redBox = document.getElementById("box-1");
